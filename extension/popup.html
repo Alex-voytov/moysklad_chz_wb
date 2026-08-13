@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>Честный ЗНАК → Wildberries</title>
+    <style>
+      body {
+        font-family: -apple-system, "Segoe UI", Arial, sans-serif;
+        width: 340px;
+        padding: 16px;
+        margin: 0;
+      }
+      h1 {
+        font-size: 15px;
+        margin: 0 0 4px;
+      }
+      p.sub {
+        font-size: 12px;
+        color: #666;
+        margin: 0 0 12px;
+      }
+      label {
+        display: block;
+        font-size: 12px;
+        color: #333;
+        margin: 10px 0 4px;
+        font-weight: 600;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 7px 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 13px;
+      }
+      .hint {
+        font-size: 11px;
+        color: #888;
+        margin-top: 4px;
+      }
+      button {
+        margin-top: 16px;
+        width: 100%;
+        padding: 9px;
+        background: #6236ff;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #4f28d4;
+      }
+      .status {
+        margin-top: 10px;
+        font-size: 12px;
+        min-height: 14px;
+      }
+      .status.ok {
+        color: #2e7d32;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Честный ЗНАК → Wildberries</h1>
+    <p class="sub">
+      Токены нужны один раз. После сохранения откройте (или обновите)
+      страницу Отгрузки в МойСклад — снизу справа появится кнопка.
+    </p>
+
+    <label for="msk">Токен МойСклад</label>
+    <input id="msk" type="password" placeholder="Постоянный токен доступа" />
+    <div class="hint">
+      Настройки → Обмен данными → API → токены доступа.
+    </div>
+
+    <label for="wb">Токен Wildberries</label>
+    <input id="wb" type="password" placeholder="Токен с доступом «Маркетплейс»" />
+    <div class="hint">
+      Личный кабинет WB → Настройки → Доступ к API. Обязательно с категорией
+      доступа «Маркетплейс».
+    </div>
+
+    <button id="save">Сохранить</button>
+    <div id="status" class="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
